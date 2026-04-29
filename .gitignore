@@ -1,0 +1,30 @@
+# Blog post — keep local, not for version control
+dogs_vs_cats_blog.md
+dogs_vs_cats_training.md
+
+# Python virtual environment
+.venv/
+
+# Trained model files (large binary — regenerate via notebook)
+model/*.keras
+model/*.h5
+
+# Pickle file from skeleton notebook
+model_so_far
+
+# Extracted dataset (large — not for version control)
+dogs-vs-cats-vvsmall/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS metadata
+.DS_Store
+
+# VS Code settings
+.vscode/
